@@ -25,7 +25,25 @@ A full-stack, single-window statutory regulatory clearance and compliance intell
 
 ## Running Locally
 
-### 1. Backend
+### Quick Start (Auto-kill Occupied Ports & Rerun)
+
+- **PowerShell (Root)**:
+  ```powershell
+  .\start.ps1           # Kills ports 8000 & 5173, starts both Backend & Frontend in separate windows
+  .\start.ps1 backend   # Kills port 8000 and restarts Backend in current terminal
+  .\start.ps1 frontend  # Kills port 5173 and restarts Frontend in current terminal
+  ```
+- **Batch / Double-click (Root)**:
+  - Double-click or run `start.bat` from terminal.
+- **Frontend only**:
+  ```bash
+  cd frontend
+  npm start             # or: npm run dev:clean / .\start.ps1 / start.bat
+  ```
+
+---
+
+### Manual Setup & Execution
 
 ```bash
 cd backend
