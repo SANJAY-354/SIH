@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "start": "node ./scripts/kill-port.cjs 5173 && vite",
+    "dev:clean": "node ./scripts/kill-port.cjs 5173 && vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview"
